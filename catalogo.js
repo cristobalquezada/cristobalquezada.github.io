@@ -1405,6 +1405,22 @@ window.CATALOGO_MATERIALES = [
 
 
 
+
+{
+  id: 61,
+  title: "Palabras en contexto · Glosario escolar",
+  section: "school",
+  level: "Recurso transversal",
+  subject: "Historia, Educación Ciudadana y Filosofía",
+  unit: "Herramientas de estudio",
+  type: "Glosario interactivo",
+  description: "Glosario de 1.000 entradas para 7º básico a 4º medio. Permite buscar conceptos, explorar por temas y analizar fragmentos de lectura con fichas contextualizadas.",
+  tags: ["Glosario", "Vocabulario", "Comprensión lectora", "Conceptos", "Historia", "Filosofía", "Educación Ciudadana"],
+  color: "#476e76",
+  symbol: "Aa",
+  url: "materiales/recursos/Glosario.html"
+},
+
 ];
 // ORDEN AUTOMÁTICO DE LOS MATERIALES
 
